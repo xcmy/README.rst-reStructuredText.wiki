@@ -1,0 +1,49 @@
+.. contents::
+
+.. section-numbering::
+
+Installation
+============
+
+
+macOS
+-----
+
+On macOS, HTTPie can be installed via `Homebrew <http://brew.sh/>`_
+(recommended):
+
+.. code-block:: bash
+
+    $ brew install httpie
+
+
+A MacPorts *port* is also available:
+
+.. code-block:: bash
+
+    $ port install httpie
+
+Linux
+-----
+
+Most Linux distributions provide a package that can be installed using the
+system package manager, for example:
+
+.. code-block:: bash
+
+    # Debian, Ubuntu, etc.
+    $ apt-get install httpie
+
+.. code-block:: bash
+
+    # Fedora, CentOS, RHEL, …
+    $ yum install httpie
+
+.. code-block:: bash
+
+    # Arch Linux
+    $ pacman -S httpie
+
+
+Windows, etc.
+-------------
